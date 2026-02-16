@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stuform With[LOCALStorage]</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        body {
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <div class="row">
+            <h2 style="color: azure;text-align: center;">STUDENTFORM TASK -1🎉</h2>
+            <div class="col-md-4">
+                <div class="card">
+
+                    <div class="card-body">
+                        <form id="stuform">
+                            <div class="form-group">
+                                <label for="fname">First Name</label>
+                                <input type="text" name="fname" id="fname" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="lname">Last Name</label>
+                                <input type="text" name="lname" id="lname" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="text" name="email" id="email" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact">Contact</label>
+                                <input type="number" name="contact" id="contact" class="form-control" required>
+                            </div>
+
+                            <button id="addstubtn" type="submit"
+                                class="btn btn-outline-primary d-block form-control">ADD STU
+                                FORM</button>
+
+                            <button id="updatestubtn" type="button"
+                                class="btn btn-outline-warning d-block d-none form-control">UPDATE STU
+                                FORM</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 offset-md-2">
+                <div class="card">
+                    <div class="card-body table-responsive">
+                        <table class="table table-bordered table-hover ">
+                            <tr class="text-center">
+                                <th>SRNO</th>
+                                <th>First Name</th>
+                                <th>Last Name</th>
+                                <th>Email</th>
+                                <th>Contact</th>
+                                <th>EDIT</th>
+                                <th>Remove</th>
+                            </tr>
+
+                            <tbody id="tbodycontainer">
+                                <!-- <tr>
+                            <td>1</td>
+                            <td>ranjna </td>
+                            <td>awradg</td>
+                            <td>raju@gmail.com</td>
+                            <td>4990509900</td>
+                            <td><i role="button" class="fa-regular fa-pen-to-square fa-2x text-primary"></i></td>
+                            <td><i role="button" class="fa-solid fa-trash fa-2x text-warning"></i></td>
+                        </tr> -->
+                            </tbody>
+
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <script src="./app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+<script src="./app.js"></script>
+</body>
+
+</html>
